@@ -37,8 +37,8 @@ public class ProductView {
         System.out.print("Type the name: ");
         String name = scanner.next();
         System.out.print("Type the Price: ");
-        String p = scanner.nextLine();
-        double price = Double.parseDouble(p);
+//        String p = scanner.nextLine();
+        double price = scanner.nextDouble();
         System.out.print("Type ID: ");
         int id = scanner.nextInt();
         System.out.print("Type description: ");
